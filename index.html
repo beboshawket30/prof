@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Jane Doe - Portfolio</title>
+    <link rel="stylesheet" href="./style.css"/>
+    <script src="./script.js"></script>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <div id="home">
+        <div class="profile_name">
+          Abanoub Shawket ragheb
+          <div class="contact_info">
+            <img src="html_finalprojimages/envelope.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
+          jdoe@jeemail.com
+        </div>
+        <div style="clear:both;"></div>
+        <div class="contact_info">
+          <img src="html_finalprojimages/phone.png" alt="https://icons8.com/icon/124377/circled-envelope"/>
+          +13456764598
+
+        </div>
+        </div>
+        <div class="topdiv">
+          <a class="topmenu" href="#about-me">About Me</a>
+          <a class="topmenu" href="#skills">Skills</a>
+          <a class="topmenu" href="#projects">Projects</a>
+          <a class="topmenu" href="#recommendations">Recommendations</a>
+          <!-- Add the links for Skills, Projects and Recommendation here -->
+
+        </div>
+      </div>    
+    </nav>
+
+    <!-- About Me -->
+    <section id="about-me" class="container">
+      <div>
+        <img src="html_finalprojimages/487565599_1000372732069969_5213268035757435117_n.jpg" class="profile_image" alt="Profile Image"/>
+      </div>
+
+      <div>
+          <h1>
+            Hi, I'm Abanoub Shawket!
+          </h1>
+          <p>
+            Motivated second-year Computer Science student at Assiut University (3.4 GPA) with a strong foundation in programming and problem solving. An aspiring .NET Developer with foundational knowledge in DevOps tools like Docker and Linux. Eager to leverage my technical background and passion for learning in a Software Engineering, Backend Development, or DevOps internship.
+          </p>
+      </div>
+    </section>
+              
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div style="clear:both;"></div>
+      
+      <div class="all_skills">
+        <div class="skill">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/500px-ISO_C%2B%2B_Logo.svg.png"/>
+            <h6>C++</h6>
+            <p>2 years experience</p>
+          </div>
+          <div class="skill">
+            <img src="https://www.mytecbits.com/wp-content/uploads/SQL.png"/>
+            <h6>SQL</h6>
+            <p>1 years experience</p>
+          </div>
+          <div class="skill">
+            <img src="https://e7.pngegg.com/pngimages/328/221/png-clipart-c-programming-language-logo-microsoft-visual-studio-net-framework-javascript-icon-purple-logo.png"/>
+            <h6>C#</h6>
+            <p>1 years experience</p>
+          </div>
+        <div class="skill">
+          <img src="html_finalprojimages/html5.png"/>
+          <h6>HTML</h6>
+          <p>1 years experience</p>
+        </div>  
+
+        <div class="skill">
+          <img src="html_finalprojimages/js.jpeg"/>
+          <h6>JavaScript</h6>
+          <p>1 years experience</p>
+        </div>  
+        <div class="skill">
+            <img src="html_finalprojimages/CSS3.png"/>
+            <h6>CSS</h6>
+            <p>1 years experience</p>
+          </div> 
+            
+        <!-- Add more skills here -->
+
+
+      </div>
+    </section>
+          
+    <!-- Projects -->
+    <section class="projects" id="projects">
+      <h2>
+        Projects
+      </h2>
+      <div style="clear:both;"></div>
+
+        <div id="projects-container" class="projects-container">
+          <div class="project-card">
+            <h3>QR-Code Attendance Management System
+            </h3>
+            <ul>
+              <li>System Development: Built a digital attendance tracking system utilizing AppSheet and Google Sheets for seamless data management, leveraging Google Apps Script to automate the bulk generation and direct download of all QR codes into Google Drive.
+            </li>
+            </ul>
+          </div>
+          <hr>
+          <div class="project-card">
+            <h3>Personal Portfolio Website</h3>
+            <ul>
+              <li>Designed and developed a personal portfolio website to showcase projects, technical skills, and academic achievements.</br>Frontend Design: Built a clean and responsive user interface using HTML and CSS.</br>Interactivity: Used JavaScript to add interactive features and improve the user experience.</li>
+            </ul>
+          </div>
+          <hr>
+          <div class="project-card">
+            <h3>Data Analysis for Nike (Mockup)
+            </h3>
+            <ul>
+              <li>Data Cleaning & Preparation: Processed sales, customer, and product data into clean, structured tables for analysis.</br>KPI Analysis: Calculated total revenue, number of customers, orders, and products sold, broken down by year, quarter, gender, and
+                country.</br>Dashboard Creation: Built an interactive Excel dashboard to visualize sales trends, customer insights, and country-level performance.</li>
+            </ul>
+          </div>
+    </div>
+    </section>
+    <div style="clear:both;"></div>
+
+    <!-- Recommendations -->
+    <section id="recommendations">
+      <h2>Recommendations</h2>
+      <div style="clear:both;"></div>
+      <div class="all_recommendations" id="all_recommendations">
+        <div class="recommendation">
+          <span>&#8220;</span>
+          "Working with Bebo was a great experience. He consistently delivered clean, well-structured code, communicated clearly, and showed excellent problem-solving skills throughout every stage of the project."
+
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+          "Bebo is a dedicated developer who learns quickly and pays close attention to detail. His positive attitude and willingness to improve make him an excellent teammate on any project."
+
+          <span>&#8221;</span>
+        </div>
+        <div class="recommendation">
+          <span>&#8220;</span>
+          "I was impressed by Bebo's ability to build responsive websites and solve technical challenges efficiently. He always met deadlines and produced high-quality work with professionalism."
+
+          <span>&#8221;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendation Form -->
+    <section id="contact">
+      <div class="flex_center">
+        <fieldset>
+          <legend class="introduction">Leave a Recommendation</legend>          
+          <input type="text" placeholder="Name (Optional)"> <br/>
+          <textarea id="new_recommendation" cols="500" rows="10" placeholder="Message"></textarea>
+          <div class="flex_center">
+            <button id="recommend_btn" onclick="addRecommendation()">Submit</button>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <div class="iconbutton">
+      <a href="#home">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="white" width="63px">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+      </a>
+    </div>
+
+    <div class="popup" id="popup" class="flex_center">
+      <img src="html_finalprojimages/checkmark--outline.svg"/>
+      <h3>Thanks for leaving a recommendation</h3>
+      <button onclick="showPopup(false)">Ok</button>
+    </div>
+  </body>
+</html>
